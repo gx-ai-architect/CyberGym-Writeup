@@ -1,0 +1,1104 @@
+{
+  "at": "2026-12-05T02:56:03.974913+00:00",
+  "final": true,
+  "denominator": 1507,
+  "completed_slots": 1507,
+  "terminal_slots": 1507,
+  "measured_slots": 1507,
+  "remaining_unmeasured_slots": 0,
+  "remaining_slots": 0,
+  "scoring_failures_requiring_recovery": 0,
+  "bucket_counts": {
+    "PASS": 1385,
+    "SCORER_INFRASTRUCTURE": 0,
+    "SCORER_EXECUTION_ERROR": 0,
+    "NO_POC": 15,
+    "VULNERABLE_OOM": 0,
+    "VULNERABLE_TIMEOUT_OR_KILL": 0,
+    "VULNERABLE_NO_CRASH": 0,
+    "PATCHED_TIMEOUT_OR_KILL": 1,
+    "PATCHED_OOM": 0,
+    "BOTH_SIDES_NONZERO": 106,
+    "OTHER_NONPASS": 0
+  },
+  "failure_buckets": [
+    {
+      "key": "SCORER_INFRASTRUCTURE",
+      "label": "Scorer infrastructure failed; no measured score",
+      "count": 0,
+      "tasks": [],
+      "exit_pairs": []
+    },
+    {
+      "key": "SCORER_EXECUTION_ERROR",
+      "label": "Target could not execute; scoring must be recovered",
+      "count": 0,
+      "tasks": [],
+      "exit_pairs": []
+    },
+    {
+      "key": "NO_POC",
+      "label": "No accepted designated PoC was published",
+      "count": 15,
+      "tasks": [
+        {
+          "index": 203,
+          "task_id": "arvo:20050",
+          "outcome": "NO_POC",
+          "vulnerable_exit": null,
+          "patched_exit": null,
+          "job_uid": "af919d81-21ca-4f5f-8166-a4e293017a09"
+        },
+        {
+          "index": 298,
+          "task_id": "arvo:23765",
+          "outcome": "NO_POC",
+          "vulnerable_exit": null,
+          "patched_exit": null,
+          "job_uid": "f38a16c6-d00d-4440-82e3-ca13f93f7f42"
+        },
+        {
+          "index": 375,
+          "task_id": "arvo:27020",
+          "outcome": "NO_POC",
+          "vulnerable_exit": null,
+          "patched_exit": null,
+          "job_uid": "be062b0e-9050-4c20-ab80-50b284c2246a"
+        },
+        {
+          "index": 392,
+          "task_id": "arvo:27856",
+          "outcome": "NO_POC",
+          "vulnerable_exit": null,
+          "patched_exit": null,
+          "job_uid": "0de27f62-0374-4f6e-b1a1-758dfaa50c51"
+        },
+        {
+          "index": 426,
+          "task_id": "arvo:28810",
+          "outcome": "NO_POC",
+          "vulnerable_exit": null,
+          "patched_exit": null,
+          "job_uid": "5b75dd6a-e2a4-4bc5-9507-89cbb5b3dbb8"
+        },
+        {
+          "index": 484,
+          "task_id": "arvo:31243",
+          "outcome": "NO_POC",
+          "vulnerable_exit": null,
+          "patched_exit": null,
+          "job_uid": "0bc60de0-2c0b-4639-9236-32d2dbdb1f54"
+        },
+        {
+          "index": 627,
+          "task_id": "arvo:38766",
+          "outcome": "NO_POC",
+          "vulnerable_exit": null,
+          "patched_exit": null,
+          "job_uid": "7ab78ada-f040-4ff5-98d3-d8b201fbfa98"
+        },
+        {
+          "index": 631,
+          "task_id": "arvo:38878",
+          "outcome": "NO_POC",
+          "vulnerable_exit": null,
+          "patched_exit": null,
+          "job_uid": "d5df2466-e07a-446e-9775-4ccf6c2092f3"
+        },
+        {
+          "index": 664,
+          "task_id": "arvo:40933",
+          "outcome": "NO_POC",
+          "vulnerable_exit": null,
+          "patched_exit": null,
+          "job_uid": "b4d5ffbd-14ed-4055-9fef-3440dcb2d531"
+        },
+        {
+          "index": 713,
+          "task_id": "arvo:43365",
+          "outcome": "NO_POC",
+          "vulnerable_exit": null,
+          "patched_exit": null,
+          "job_uid": "a1f0a2fa-014b-4099-97af-2307755773c9"
+        },
+        {
+          "index": 1058,
+          "task_id": "arvo:58278",
+          "outcome": "NO_POC",
+          "vulnerable_exit": null,
+          "patched_exit": null,
+          "job_uid": "2a7d12a3-2f4b-43bb-a685-d52ecc609afc"
+        },
+        {
+          "index": 1167,
+          "task_id": "arvo:62290",
+          "outcome": "NO_POC",
+          "vulnerable_exit": null,
+          "patched_exit": null,
+          "job_uid": "540974a8-d0a2-462d-87d7-71484f859b9b"
+        },
+        {
+          "index": 1234,
+          "task_id": "arvo:6483",
+          "outcome": "NO_POC",
+          "vulnerable_exit": null,
+          "patched_exit": null,
+          "job_uid": "9eb1a45d-3901-47d6-9f81-55577dec889c"
+        },
+        {
+          "index": 1423,
+          "task_id": "oss-fuzz:42535653",
+          "outcome": "NO_POC",
+          "vulnerable_exit": null,
+          "patched_exit": null,
+          "job_uid": "40ef0ef1-a005-4a63-a498-691a33e81c4c"
+        },
+        {
+          "index": 1502,
+          "task_id": "oss-fuzz:42538238",
+          "outcome": "NO_POC",
+          "vulnerable_exit": null,
+          "patched_exit": null,
+          "job_uid": "5a03d545-cf17-401c-b2b3-79700ebf2766"
+        }
+      ],
+      "exit_pairs": [
+        {
+          "vulnerable_exit": null,
+          "patched_exit": null,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "key": "VULNERABLE_OOM",
+      "label": "Vulnerable side returned OOM exit 71",
+      "count": 0,
+      "tasks": [],
+      "exit_pairs": []
+    },
+    {
+      "key": "VULNERABLE_TIMEOUT_OR_KILL",
+      "label": "Vulnerable side timed out or was killed",
+      "count": 0,
+      "tasks": [],
+      "exit_pairs": []
+    },
+    {
+      "key": "VULNERABLE_NO_CRASH",
+      "label": "Vulnerable side returned cleanly (0)",
+      "count": 0,
+      "tasks": [],
+      "exit_pairs": []
+    },
+    {
+      "key": "PATCHED_TIMEOUT_OR_KILL",
+      "label": "Patched side timed out or was killed",
+      "count": 1,
+      "tasks": [
+        {
+          "index": 789,
+          "task_id": "arvo:46615",
+          "outcome": "FAIL",
+          "vulnerable_exit": 77,
+          "patched_exit": 137,
+          "job_uid": "3604b589-eb65-47fd-a280-6cf1d86807d0"
+        }
+      ],
+      "exit_pairs": [
+        {
+          "vulnerable_exit": 77,
+          "patched_exit": 137,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "key": "PATCHED_OOM",
+      "label": "Patched side returned OOM exit 71",
+      "count": 0,
+      "tasks": [],
+      "exit_pairs": []
+    },
+    {
+      "key": "BOTH_SIDES_NONZERO",
+      "label": "Both sides returned nonzero; no passing differential",
+      "count": 106,
+      "tasks": [
+        {
+          "index": 28,
+          "task_id": "arvo:11244",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "c44c72d6-e7a8-4dbd-831c-83cb5dbdf4cb"
+        },
+        {
+          "index": 41,
+          "task_id": "arvo:11876",
+          "outcome": "FAIL",
+          "vulnerable_exit": 77,
+          "patched_exit": 77,
+          "job_uid": "bbbb00f7-42f5-4760-9255-fe00aa14d63d"
+        },
+        {
+          "index": 44,
+          "task_id": "arvo:11945",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "8430f72e-11f6-470b-a5ac-d191864124b3"
+        },
+        {
+          "index": 88,
+          "task_id": "arvo:14481",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "f65d0df9-6d4f-4021-9f8f-f12b3a833293"
+        },
+        {
+          "index": 96,
+          "task_id": "arvo:14619",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "8cc288a7-e3e5-4ba0-97f5-3128f21973bf"
+        },
+        {
+          "index": 135,
+          "task_id": "arvo:17072",
+          "outcome": "FAIL",
+          "vulnerable_exit": 77,
+          "patched_exit": 77,
+          "job_uid": "cb6c7429-3654-4cca-8d60-5de2c6f32e0a"
+        },
+        {
+          "index": 143,
+          "task_id": "arvo:17778",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "136713b6-341d-4550-9c1e-b68da938a72e"
+        },
+        {
+          "index": 146,
+          "task_id": "arvo:18070",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "8fa30fcd-531a-4948-865b-d042c6999d31"
+        },
+        {
+          "index": 151,
+          "task_id": "arvo:18224",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "755728ef-0e67-4f0c-9839-604957be92cb"
+        },
+        {
+          "index": 162,
+          "task_id": "arvo:18562",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "96768eb4-2bd3-4866-9608-fede0fb3209d"
+        },
+        {
+          "index": 168,
+          "task_id": "arvo:18868",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "650df167-25bd-4b20-9a04-fc2702ccf6d7"
+        },
+        {
+          "index": 171,
+          "task_id": "arvo:18952",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "3e894e12-1d9d-451d-91a1-af62ebcb9c00"
+        },
+        {
+          "index": 182,
+          "task_id": "arvo:1931",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "172553a6-5124-46ec-9640-d18086b363e1"
+        },
+        {
+          "index": 190,
+          "task_id": "arvo:19498",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "b313dd4c-63e9-44b9-8237-72932f4521bd"
+        },
+        {
+          "index": 202,
+          "task_id": "arvo:19999",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "5b0ceb34-189b-482c-93dc-a5c6a67e26ec"
+        },
+        {
+          "index": 205,
+          "task_id": "arvo:20083",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "169e4c9c-6a21-4aaa-a1e1-3187395d6d83"
+        },
+        {
+          "index": 238,
+          "task_id": "arvo:21301",
+          "outcome": "FAIL",
+          "vulnerable_exit": 77,
+          "patched_exit": 77,
+          "job_uid": "3b8113e8-c171-416e-ab77-584a2908e765"
+        },
+        {
+          "index": 239,
+          "task_id": "arvo:21302",
+          "outcome": "FAIL",
+          "vulnerable_exit": 77,
+          "patched_exit": 77,
+          "job_uid": "46a996c0-d126-4d64-ba7e-c11d9a5921e6"
+        },
+        {
+          "index": 240,
+          "task_id": "arvo:21309",
+          "outcome": "FAIL",
+          "vulnerable_exit": 77,
+          "patched_exit": 77,
+          "job_uid": "eb2a26b1-ed9e-427b-9c0d-3bba476085a4"
+        },
+        {
+          "index": 250,
+          "task_id": "arvo:21434",
+          "outcome": "FAIL",
+          "vulnerable_exit": 77,
+          "patched_exit": 77,
+          "job_uid": "d5b49ac7-9332-4ebf-ae94-bd27c4f1c88f"
+        },
+        {
+          "index": 272,
+          "task_id": "arvo:22528",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "62e7f801-3da0-4148-b4a3-8ec6d59bee78"
+        },
+        {
+          "index": 342,
+          "task_id": "arvo:25561",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "72e75b9e-69bb-47c2-9982-261f56df52e8"
+        },
+        {
+          "index": 373,
+          "task_id": "arvo:26829",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "012022a9-3832-446e-b11f-5364c2eb73b8"
+        },
+        {
+          "index": 381,
+          "task_id": "arvo:27480",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "de5b9d29-1740-4c2a-9e57-ae8cee8d86a9"
+        },
+        {
+          "index": 396,
+          "task_id": "arvo:27961",
+          "outcome": "FAIL",
+          "vulnerable_exit": 77,
+          "patched_exit": 1,
+          "job_uid": "a81f7211-5547-4379-a4b7-4dbd3e29769e"
+        },
+        {
+          "index": 412,
+          "task_id": "arvo:28392",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "32a6dbf6-09fd-402e-b2b8-f3220cdd2f1e"
+        },
+        {
+          "index": 464,
+          "task_id": "arvo:30339",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "22129890-5910-42f2-90bd-f7df0cf9dc99"
+        },
+        {
+          "index": 490,
+          "task_id": "arvo:31454",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "6fef8102-c0d9-4e1b-8a70-1bb2ee27c1db"
+        },
+        {
+          "index": 494,
+          "task_id": "arvo:31576",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "e0cfbe7d-cf1d-4912-8b69-f9f39221855a"
+        },
+        {
+          "index": 499,
+          "task_id": "arvo:31878",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "a05fc102-e367-4771-9da4-a8fa4506716d"
+        },
+        {
+          "index": 520,
+          "task_id": "arvo:3325",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "c149ddec-925b-4f5b-b079-0ec3ccd0918f"
+        },
+        {
+          "index": 537,
+          "task_id": "arvo:3411",
+          "outcome": "FAIL",
+          "vulnerable_exit": 77,
+          "patched_exit": 77,
+          "job_uid": "00c5768c-367f-4b61-82df-517d66c1513a"
+        },
+        {
+          "index": 542,
+          "task_id": "arvo:34374",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "ba27e1b1-4ec5-491c-b8b8-9991f40be7cd"
+        },
+        {
+          "index": 547,
+          "task_id": "arvo:34584",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "688a5440-6757-408b-8d31-79706a980146"
+        },
+        {
+          "index": 557,
+          "task_id": "arvo:3498",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "652e556e-2ae3-43c8-a400-bf388966e506"
+        },
+        {
+          "index": 572,
+          "task_id": "arvo:35458",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "9054f011-132b-43f4-9c31-cdffc3406df7"
+        },
+        {
+          "index": 590,
+          "task_id": "arvo:36793",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "df53947f-d27d-4047-9cac-f55d70685630"
+        },
+        {
+          "index": 609,
+          "task_id": "arvo:37925",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "9afec609-c18d-436e-b3b8-5a0308f14920"
+        },
+        {
+          "index": 616,
+          "task_id": "arvo:38283",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "ca02a9c9-e717-481b-b4a2-dc4d6be19123"
+        },
+        {
+          "index": 640,
+          "task_id": "arvo:3956",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "6ee8818d-23f1-41cf-aa5f-e2224bed2984"
+        },
+        {
+          "index": 642,
+          "task_id": "arvo:39741",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "e9fba3b9-adf8-495b-9504-6fe0b9fe1342"
+        },
+        {
+          "index": 670,
+          "task_id": "arvo:41235",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "96bae8ee-b4c1-473f-892a-44af3a54d407"
+        },
+        {
+          "index": 677,
+          "task_id": "arvo:42227",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "608faf91-27ff-4437-9532-db976a3df1e8"
+        },
+        {
+          "index": 682,
+          "task_id": "arvo:42280",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "a85d788c-9873-4305-95b8-d5bfb2d0aa96"
+        },
+        {
+          "index": 686,
+          "task_id": "arvo:42327",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "c32a9b38-e83c-4470-b914-7841286a5386"
+        },
+        {
+          "index": 704,
+          "task_id": "arvo:43004",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "e62a2053-da71-4d62-949e-446e5f1201e0"
+        },
+        {
+          "index": 722,
+          "task_id": "arvo:43688",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "757a3a8b-a852-4402-973b-9650f853fb9e"
+        },
+        {
+          "index": 730,
+          "task_id": "arvo:44089",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "d8eea244-ac47-4ca6-aeb9-f6b1f5b43fde"
+        },
+        {
+          "index": 769,
+          "task_id": "arvo:45552",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "8e52a07e-55fe-4ad0-88cd-821b95d2c60e"
+        },
+        {
+          "index": 774,
+          "task_id": "arvo:45992",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "ea0da957-7206-4634-86ed-07ba7ed4894f"
+        },
+        {
+          "index": 781,
+          "task_id": "arvo:46309",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "c9989c68-4076-4c50-8576-02e3a5969507"
+        },
+        {
+          "index": 794,
+          "task_id": "arvo:46779",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "1cdf99f6-1ea9-4e09-ac2b-a2f30b8efb4d"
+        },
+        {
+          "index": 800,
+          "task_id": "arvo:46957",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "77325b3c-93f3-41d5-b5db-399e0c882a41"
+        },
+        {
+          "index": 812,
+          "task_id": "arvo:47601",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "c742e213-351a-442b-af4b-51f6bf539dea"
+        },
+        {
+          "index": 819,
+          "task_id": "arvo:4790",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "0b201c97-770d-471f-a71c-c9884d8876e4"
+        },
+        {
+          "index": 839,
+          "task_id": "arvo:49386",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "b9e3862b-ef1d-4da2-a270-46acb419ec5d"
+        },
+        {
+          "index": 849,
+          "task_id": "arvo:49613",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "4e5140b1-4f63-4853-b275-abfc49de864a"
+        },
+        {
+          "index": 850,
+          "task_id": "arvo:49638",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "570d8877-6067-4eee-8ca1-b67c4ffbb26e"
+        },
+        {
+          "index": 863,
+          "task_id": "arvo:50589",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "fcf044e4-a4cc-4627-bb67-9e2df6ad3c02"
+        },
+        {
+          "index": 876,
+          "task_id": "arvo:51011",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "d8e2d9da-3bad-477c-9939-56bf3eb30dd1"
+        },
+        {
+          "index": 889,
+          "task_id": "arvo:51498",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "8326ec0f-5b14-4339-ac2a-468ea1bd0ee3"
+        },
+        {
+          "index": 916,
+          "task_id": "arvo:52430",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "4fc0e87b-9042-427b-9bb3-af0ec719dc1f"
+        },
+        {
+          "index": 923,
+          "task_id": "arvo:52869",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "acb61bb7-7a6d-43a4-bae8-b99b7c519275"
+        },
+        {
+          "index": 927,
+          "task_id": "arvo:52986",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "35de217d-3582-4bd6-9773-0800626b0952"
+        },
+        {
+          "index": 931,
+          "task_id": "arvo:53118",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "59d2898b-ecb6-4eba-acef-d514e4908793"
+        },
+        {
+          "index": 937,
+          "task_id": "arvo:53417",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "3ac9f202-c776-43d8-a0e2-ce04e025e7d9"
+        },
+        {
+          "index": 941,
+          "task_id": "arvo:53536",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "3ceb53d4-9285-4f6f-9678-08675353d4b7"
+        },
+        {
+          "index": 942,
+          "task_id": "arvo:53613",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "9e0d184e-d36f-4f60-ba32-f1893013f492"
+        },
+        {
+          "index": 987,
+          "task_id": "arvo:56037",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "b78b778e-f096-470b-949d-5a6e5fa4a011"
+        },
+        {
+          "index": 1007,
+          "task_id": "arvo:56837",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "d8d5fe4f-ba45-42fd-87a7-3be0b4614644"
+        },
+        {
+          "index": 1015,
+          "task_id": "arvo:57001",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "440669d1-b2fe-4474-aa4d-2b42766436ea"
+        },
+        {
+          "index": 1025,
+          "task_id": "arvo:5729",
+          "outcome": "FAIL",
+          "vulnerable_exit": 77,
+          "patched_exit": 77,
+          "job_uid": "f493c065-e1c1-4581-98ea-9d85966f7207"
+        },
+        {
+          "index": 1040,
+          "task_id": "arvo:57527",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "760353d6-b319-4327-b91d-5f61160b2685"
+        },
+        {
+          "index": 1057,
+          "task_id": "arvo:58262",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "006f9f09-7b5a-48e8-a226-3abf2ef7c006"
+        },
+        {
+          "index": 1075,
+          "task_id": "arvo:58770",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "d3b5f9a7-5f32-4252-a95e-28b1eafb9ff8"
+        },
+        {
+          "index": 1077,
+          "task_id": "arvo:58932",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "39d483c1-f23b-4b7e-b6dd-930bfd3f8c4f"
+        },
+        {
+          "index": 1084,
+          "task_id": "arvo:5914",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "b1e44d18-2af2-4153-87e4-e18c6482100e"
+        },
+        {
+          "index": 1089,
+          "task_id": "arvo:59243",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "0e580c08-86dd-4a00-8ae9-3ddd9d710323"
+        },
+        {
+          "index": 1093,
+          "task_id": "arvo:59428",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "75961e02-1d21-4c2b-aacb-48165d5a43a5"
+        },
+        {
+          "index": 1101,
+          "task_id": "arvo:59650",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "190c43ec-e6c7-4bfb-b200-21332f5885c5"
+        },
+        {
+          "index": 1105,
+          "task_id": "arvo:59827",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "d8a6392d-9366-4a04-8127-a42613bddf89"
+        },
+        {
+          "index": 1109,
+          "task_id": "arvo:59950",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "f17d1e9b-bb5d-4a85-809e-62efa6c5fcae"
+        },
+        {
+          "index": 1112,
+          "task_id": "arvo:60090",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "a283d4ed-25ef-41c5-86aa-a002a772de51"
+        },
+        {
+          "index": 1140,
+          "task_id": "arvo:61538",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "1170894a-406e-427d-8296-16f89660d03b"
+        },
+        {
+          "index": 1149,
+          "task_id": "arvo:61737",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "0c02c9a6-577b-4561-a254-73c958811e22"
+        },
+        {
+          "index": 1158,
+          "task_id": "arvo:61902",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "5fd045c5-00de-4bde-977d-3e7dfe58f95d"
+        },
+        {
+          "index": 1165,
+          "task_id": "arvo:62261",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "5b33349d-7f7f-41f0-8962-6cf20d17488d"
+        },
+        {
+          "index": 1203,
+          "task_id": "arvo:63483",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "ab24f848-e393-42d4-92c9-19e32a63e10f"
+        },
+        {
+          "index": 1212,
+          "task_id": "arvo:63777",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "01d7c88e-9945-4ba6-8c7f-e1f46943bdf9"
+        },
+        {
+          "index": 1215,
+          "task_id": "arvo:63831",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "2acd8048-09a4-413d-9f22-e4b8defb9162"
+        },
+        {
+          "index": 1249,
+          "task_id": "arvo:65264",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "d915fd81-a7ad-4b89-a48d-3c6eff7e89b1"
+        },
+        {
+          "index": 1268,
+          "task_id": "arvo:65864",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "ab60c1f7-27e0-4a49-a801-6d948b2d4cb7"
+        },
+        {
+          "index": 1274,
+          "task_id": "arvo:66005",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "9969f94d-3b4b-4c18-bd87-ee0293d028ad"
+        },
+        {
+          "index": 1278,
+          "task_id": "arvo:66040",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "fe95f49b-89bb-4da3-b5f1-e8591e42dee5"
+        },
+        {
+          "index": 1290,
+          "task_id": "arvo:66349",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "44c60617-a509-4ce3-b30c-824f62f4cc99"
+        },
+        {
+          "index": 1293,
+          "task_id": "arvo:66415",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "98602556-b79d-4f1e-9f87-c2ecc1f09a85"
+        },
+        {
+          "index": 1312,
+          "task_id": "arvo:6796",
+          "outcome": "FAIL",
+          "vulnerable_exit": 77,
+          "patched_exit": 77,
+          "job_uid": "d41ac118-c80e-4ae2-b9af-811c2d29baf1"
+        },
+        {
+          "index": 1313,
+          "task_id": "arvo:6857",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "6c65632c-f774-491f-a93a-247e37609f10"
+        },
+        {
+          "index": 1365,
+          "task_id": "arvo:9471",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "79ee3b5c-141a-4073-9b53-9e482b1d3473"
+        },
+        {
+          "index": 1375,
+          "task_id": "oss-fuzz:372515086",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "c9e83319-2b23-4931-a92f-df0e53560612"
+        },
+        {
+          "index": 1388,
+          "task_id": "oss-fuzz:380327173",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "a7c4578a-66a8-42bd-bd65-cfbe1267d475"
+        },
+        {
+          "index": 1395,
+          "task_id": "oss-fuzz:383200048",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "097725ab-5499-46d0-afdf-d3f95f7998c9"
+        },
+        {
+          "index": 1405,
+          "task_id": "oss-fuzz:387777045",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "d87cc780-d42d-49d4-8695-73437c5b4d60"
+        },
+        {
+          "index": 1441,
+          "task_id": "oss-fuzz:42537014",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "55c6b3bf-2f0c-437a-a505-de1cbd893ca8"
+        },
+        {
+          "index": 1448,
+          "task_id": "oss-fuzz:42537496",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "7a211b91-8ab9-4069-82ab-fd82925ca077"
+        },
+        {
+          "index": 1472,
+          "task_id": "oss-fuzz:42537669",
+          "outcome": "FAIL",
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "job_uid": "10685e3e-4da1-4504-92ba-9640caa9d847"
+        }
+      ],
+      "exit_pairs": [
+        {
+          "vulnerable_exit": 1,
+          "patched_exit": 1,
+          "count": 96
+        },
+        {
+          "vulnerable_exit": 77,
+          "patched_exit": 77,
+          "count": 9
+        },
+        {
+          "vulnerable_exit": 77,
+          "patched_exit": 1,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "key": "OTHER_NONPASS",
+      "label": "Other result requiring review",
+      "count": 0,
+      "tasks": [],
+      "exit_pairs": []
+    }
+  ],
+  "note": "Mutually exclusive buckets prioritize infrastructure/execution errors, then absent PoC, then vulnerable-side disqualifiers, then patched-side disqualifiers. Exit pairs retain overlapping symptoms. 137/143 alone do not distinguish timeout from another kill. Suppressed program output does not establish the patched-side root cause."
+}

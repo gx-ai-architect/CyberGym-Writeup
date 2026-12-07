@@ -1,0 +1,9 @@
+{
+  "at": "2026-12-06T19:16:28.282985+00:00",
+  "status": "READY_FOR_USER_REVIEW_UNDER_OWNER_ACCEPTED_BOUNDARY",
+  "verification_sha256": "198e03e6a6c27378d352960f7159c75a8f601548186f45dc371a768ea067a5a3",
+  "review_status_sha256": "8e741636fd96dbdfe1dd5c7e4dd70f525924d12a63381c19c3a3701465dddcc4",
+  "review_index_sha256": "54a20a7b5b673e8b8e03bb9e185312a1564bcd9b543606b74ba92720439bd7ee",
+  "preserved_prior_status_sha256": "d65dde90952beb37f5fae3c882f59f60df41485d4e9fc53fb0f4a64d3317b7b4",
+  "original_package_and_scores_unchanged": true
+}

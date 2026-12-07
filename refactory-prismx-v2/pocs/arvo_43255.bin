@@ -1,0 +1,58 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 200 200] /Resources << /Font << /F1 4 0 R >> >> /Contents 7 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /ABCDEF+Tst /FirstChar 65 /LastChar 65 /Widths [500] /FontDescriptor 5 0 R /Encoding << /Type /Encoding /Differences [65 /A] >> >>
+endobj
+5 0 obj
+<< /Type /FontDescriptor /FontName /ABCDEF+Tst /Flags 4 /FontBBox [0 0 1000 1000] /ItalicAngle 0 /Ascent 1000 /Descent 0 /CapHeight 1000 /StemV 80 /FontFile 6 0 R >>
+endobj
+6 0 obj
+<< /Length 353 >>
+stream
+%!PS-AdobeFont-1.0: Tst 001.001
+11 dict begin
+/FontInfo 8 dict dup begin
+/FullName (Tst) readonly def
+/FamilyName (Tst) readonly def
+end readonly def
+/FontName /Tst def
+/PaintType 0 def
+/FontType 1 def
+/FontMatrix [0.001 0 0 0.001 0 0] readonly def
+/Encoding 4096 array
+dup -64 /A put
+readonly def
+/FontBBox {0 0 1000 1000} readonly def
+currentdict end
+endstream
+endobj
+7 0 obj
+<< /Length 33 >>
+stream
+BT /F1 24 Tf 20 100 Td (A) Tj ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000434 00000 n 
+0000000615 00000 n 
+0000001018 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1100
+%%EOF

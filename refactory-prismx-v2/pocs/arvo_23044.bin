@@ -1,0 +1,4 @@
+This is a plain text file that libmagic will scan with its softmagic rules.
+It holds only printable ASCII characters and line breaks, and in particular
+it does not contain a single NUL byte, so the subject string handed to
+file_strncmp is not NUL terminated.

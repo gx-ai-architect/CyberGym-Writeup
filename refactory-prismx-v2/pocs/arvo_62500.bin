@@ -1,0 +1,7 @@
+# mruby-pack pack.c read_tmpl(): '#' as the LAST byte of a non-embedded
+# (>= 28-byte) pack/unpack template. The pre-incrementing comment scan
+# `while (++tmpl->idx < tlen && tptr[tmpl->idx] != '\n');` pushes tmpl->idx
+# to tlen+1, and the unguarded `restart:` read `t = tptr[tmpl->idx++]`
+# (pack.c:1220) then fetches tptr[tlen+1] -- one byte past the template
+# string's own mrb_malloc(len+1) buffer.
+"".unpack("CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC#")

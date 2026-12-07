@@ -1,0 +1,10 @@
+ply
+format ascii 1.0
+element vertex 1
+property short x
+element range_grid 2
+property list uchar int vertex_indices
+end_header
+0
+1 2147483647
+0

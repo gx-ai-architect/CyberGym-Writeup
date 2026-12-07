@@ -1,0 +1,3 @@
+delete Array.prototype.length;
+Array.prototype.length = 2147483648;
+Array.prototype.push(1);

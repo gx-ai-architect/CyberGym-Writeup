@@ -1,0 +1,14 @@
+%%!PS
+<< /cupsBitsPerColor 1 /cupsColorSpace 0 >> setpagedevice
+1 0 { pop } setscreen
+0.5 setgray
+0 0 10 10 rectfill
+/str 1 string def
+str 0 16#7f put
+gsave
+-60 300 translate
+720 37749 scale
+1 1 8 [1 0 0 -1 0 1]
+{ str } bind image
+grestore
+showpage

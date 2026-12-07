@@ -1,0 +1,30 @@
+%!PS
+
+/F2 15 dict def
+F2 begin
+/FontName /F2 def
+/FontType 2 def
+/FontMatrix [0.001 0 0 0.001 0 0] def
+/FontBBox [0 0 1000 1000] def
+/PaintType 0 def
+/Encoding 256 array def
+0 1 255 {Encoding exch /.notdef put} for
+Encoding 65 /A put
+/Private 8 dict def
+Private begin
+  /lenIV -1 def
+  /Subrs [ ] def
+  /GlobalSubrs [ ] def
+  /defaultWidthX 500 def
+  /nominalWidthX 0 def
+end
+/CharStrings 2 dict def
+CharStrings begin
+  /.notdef <8b0e> def
+  /A <f888160c0e0e> def
+end
+end
+/F2 F2 definefont pop
+/F2 findfont 100 scalefont setfont
+50 700 moveto (A) show
+showpage

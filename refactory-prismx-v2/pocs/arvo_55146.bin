@@ -1,0 +1,6 @@
+{
+	"key" = "value";
+	"array" = (1, 2, 3);
+	"data" = <abadcafe>;
+}
+/* trailing comment truncated at end of file

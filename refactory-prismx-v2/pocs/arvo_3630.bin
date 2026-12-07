@@ -1,0 +1,3 @@
++proj=lsat +lsat=1 +path=300
++proj=longlat +ellps=WGS84
+2 49

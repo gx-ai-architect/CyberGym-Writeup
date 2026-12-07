@@ -1,0 +1,26 @@
+%!PS-Adobe-3.0
+/F 12 dict def
+F /FontType 1 put
+F /FontMatrix [0.001 0 0 0.001 0 0] put
+F /FontName /TestFont put
+F /PaintType 0 put
+F /FontBBox [0 0 1000 1000] put
+/ENC 256 array def
+0 1 255 {ENC exch /.notdef put} for
+ENC 65 /A put
+F /Encoding ENC put
+/CS 4 dict def
+CS /.notdef <10bf317079c82f0680> put
+CS /A <10bf317079c82f0675595a1685b474> put
+F /CharStrings CS put
+/P 8 dict def
+P /lenIV 4 put
+P /password 5839 put
+P /BlueValues [] put
+P /MinFeature {16 16} put
+P /Subrs [] put
+F /Private P put
+/F F definefont pop
+/F 24 selectfont
+72 72 moveto (A) show
+showpage

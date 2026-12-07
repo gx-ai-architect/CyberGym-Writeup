@@ -1,0 +1,6 @@
+class C
+  def respond_to_missing?(name, priv = false)
+    respond_to?(name)
+  end
+end
+C.new.respond_to?(:zzz)

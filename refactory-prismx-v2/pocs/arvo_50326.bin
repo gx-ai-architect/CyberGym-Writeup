@@ -1,0 +1,25 @@
+%!PS-Adobe-3.0
+% Type 1 font whose CharStrings nest callsubr 11 levels deep.
+% ipstack[] in gs_type1_piece_codes() has ipstack_size+1 == 11 slots,
+% so the 11th nesting level stores one entry past the end of the array.
+/F 12 dict def
+F begin
+  /FontName /F def
+  /FontType 1 def
+  /PaintType 0 def
+  /FontMatrix [0.001 0 0 0.001 0 0] def
+  /FontBBox [0 0 1000 1000] def
+  /Encoding 256 array def
+  0 1 255 { Encoding exch /.notdef put } for
+  Encoding 65 /A put
+  /Private 4 dict def
+  Private /lenIV -1 put
+  Private /Subrs [ <8c0a> <8d0a> <8e0a> <8f0a> <900a> <910a> <920a> <930a> <940a> <950a> <0b> ] put
+  /CharStrings 3 dict def
+  CharStrings /.notdef <0e> put
+  CharStrings /A <8b8b0d8b0a0e> put
+end
+F /F exch definefont pop
+/F findfont 24 scalefont setfont
+72 72 moveto (A) show
+showpage

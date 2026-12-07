@@ -1,0 +1,5 @@
+%!PS
+/PDFctx .PDFInit def
+{ (/nonexistent-file-xyz) PDFctx .PDFFile } stopped pop
+{ <303132333435363738396162636465666768696a6b6c6d6e6f707172737475767778797a4142434445464748494a4b4c4d4e4f505152535455565758595a21210a> /ReusableStreamDecode filter PDFctx .PDFStream } stopped pop
+PDFctx .PDFClose

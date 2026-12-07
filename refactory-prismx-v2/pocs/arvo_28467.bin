@@ -1,0 +1,7 @@
+(class c1 (p1))
+(classorder (c1))
+(optional o
+  (common com1 (cp1))
+  (classcommon c1 com1)
+  (allow undefined_t self (c1 (p1)))
+)

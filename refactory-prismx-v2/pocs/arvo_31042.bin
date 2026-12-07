@@ -1,0 +1,7 @@
+user=root
+uid=0
+gid=0
+cwd=/
+tty=/dev/pts/1
+host=localhost
+argv=/sudoedit

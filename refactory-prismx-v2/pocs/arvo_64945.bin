@@ -1,0 +1,10 @@
+keep = []
+i = 0
+while i < 20000
+  keep << ("x" * 119)
+  begin
+    sprintf("%f", 2.0**-1074)
+  rescue
+  end
+  i += 1
+end

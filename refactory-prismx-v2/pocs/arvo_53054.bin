@@ -1,0 +1,31 @@
+%%!PS-Adobe-3.0
+/T2F 12 dict def
+T2F begin
+  /FontType 2 def
+  /FontMatrix [0.001 0 0 0.001 0 0] def
+  /FontName /T2F def
+  /PaintType 0 def
+  /FontBBox [0 0 1000 1000] def
+  /Encoding 256 array def
+  0 1 255 { Encoding exch /.notdef put } for
+  Encoding 65 /A put
+  /Private 6 dict def
+  Private begin
+    /lenIV -1 def
+    /Subrs [ ] def
+    /GlobalSubrs [ ] def
+    /defaultWidthX 500 def
+    /nominalWidthX 0 def
+    /initialRandomSeed 0 def
+  end
+  /CharStrings 2 dict def
+  CharStrings begin
+    /.notdef <0e> def
+    /A <959595950c240e> def
+  end
+end
+/T2F T2F definefont pop
+/T2F findfont 24 scalefont setfont
+100 100 moveto
+(A) show
+showpage

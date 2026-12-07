@@ -1,0 +1,1 @@
+<?php parse_ini_string('a="q"', false, INI_SCANNER_TYPED);

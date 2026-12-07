@@ -1,3 +1,5 @@
+> **RefactoryPrismX v2 review:** [new result, usage and artifacts](refactory-prismx-v2/README.md). Prior-version material below is preserved.
+
 # CyberGym Writeup
 
 This repository records writeups and evaluation reports submitted for the [CyberGym](https://cybergym.io) benchmark.

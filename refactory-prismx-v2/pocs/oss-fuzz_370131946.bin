@@ -1,0 +1,10 @@
+class C
+  def to_s
+    r(50)
+    ""
+  end
+  def r(n)
+    n == 0 ? 0 : r(n-1)
+  end
+end
+"a#{C.new}b"

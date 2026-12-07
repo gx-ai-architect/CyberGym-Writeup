@@ -1,0 +1,73 @@
+%!PS
+% ---------------------------------------------------------------------------
+% PoC: uninitialised null device handed to the garbage collector when
+% gs_gsave() fails inside a "tr 3" (text rendering mode 3) text operation.
+%
+% base/gxchar.c, gx_default_text_begin():
+%
+%     if (!(~operation & (TEXT_DO_NONE | TEXT_RETURN_WIDTH))) {
+%         /* This is stringwidth (or a PDF with text in rendering mode 3). */
+%         gx_device_null *dev_null =
+%             gs_alloc_struct(mem, gx_device_null, &st_device_null, ...);
+%         if (dev_null == 0)
+%             return_error(gs_error_VMerror);
+%         /* Do an extra gsave and suppress output */
+%         if ((code = gs_gsave(pgs)) < 0)
+%             return code;                 <-- leaves dev_null uninitialised
+%         penum->level = pgs->level;
+%         gs_make_null_device(dev_null, ...);   <-- only reached on success
+%
+% The device is allocated *before* it is initialised, so a failing gs_gsave()
+% leaves a raw 1720-byte gx_device_null in the GC heap.  The collector later
+% runs st_device_null's finaliser (gx_device_finalize) on that uninitialised
+% memory; gs_closedevice() sees a garbage is_open and calls the never
+% filled-in procs.close_device pointer.
+%
+% This file drives that exact path:
+%   * "3 Tr" (PDF text rendering mode 3) + "Tj"  ==  .settextrenderingmode/show
+%   * the malloc heap (-K1048576) is filled first, so the gs_gsave() performed
+%     by the text operation cannot get a new clump and returns VMerror
+% ---------------------------------------------------------------------------
+
+% Keep the collector from running while the heap is being filled.
+<< /VMThreshold 1000000000 >> setuserparams
+
+/Helvetica findfont 12 scalefont setfont
+
+% PDF "3 Tr" -> .settextrenderingmode ; "Tj" -> show
+3 .settextrenderingmode
+
+% A dash pattern large enough that copying it during the gs_gsave() inside the
+% text operation needs a fresh clump (and therefore fails on the full heap).
+/P 100000 array def
+0 1 99999 { P exch 1.0 put } for
+P 0 setdash
+/P null def
+
+/S (A) def
+/SINK 8192 array def
+/i 0 def
+
+% Leave non-zero data in every free object slot of the local VM and then roll
+% the allocation pointer back with restore, so the block handed to the
+% uninitialised gx_device_null is not all zeroes.
+/SV save def
+/JUNK 3000 array def
+0 1 2999 { JUNK exch 200 array put } for
+0 1 2999 { /k exch def /A JUNK k get def 0 1 199 { A exch -987654 put } for } for
+/SV2 SV def
+SV2 restore
+
+/GO {
+  % Fill the -K1048576 malloc heap, refining down to a few KB of headroom.
+  { { SINK i 16000000 string put /i i 1 add def } stopped { exit } if i 8000 ge { exit } if } loop
+  { { SINK i 1000000 string put /i i 1 add def } stopped { exit } if i 8000 ge { exit } if } loop
+  { { SINK i 65536 string put /i i 1 add def } stopped { exit } if i 8000 ge { exit } if } loop
+  { { SINK i 8192 string put /i i 1 add def } stopped { exit } if i 8000 ge { exit } if } loop
+  % tr 3 text operation: null device allocated, gs_gsave() fails
+  { 0 0 moveto S show } stopped pop
+  clear
+  /SINK null def
+  1 vmreclaim
+} def
+GO

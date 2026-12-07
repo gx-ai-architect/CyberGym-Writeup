@@ -1,0 +1,6 @@
+sudoedit=true
+user=root
+uid=0
+gid=0
+host=localhost
+argv=/etc/hosts

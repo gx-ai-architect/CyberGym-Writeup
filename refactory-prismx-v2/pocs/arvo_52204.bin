@@ -1,0 +1,2 @@
+INVITE sip:alice@example.com SIP/2.0
+X-Foo: no-newline-at-eof

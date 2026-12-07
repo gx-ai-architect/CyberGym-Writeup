@@ -1,0 +1,3 @@
+%!PS
+errordict /undefinedresult { pop } put
+[ /Separation /Spot1 /DeviceRGB { count 5 ge { pop pop pop pop pop } if } ] setcolorspace

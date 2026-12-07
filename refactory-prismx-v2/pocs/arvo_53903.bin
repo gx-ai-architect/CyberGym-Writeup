@@ -1,0 +1,13 @@
+%!PS
+% Create a 24-bit 64x64 memory device (gx_device_memory) and install it as the
+% current device: mem_open() -> gdev_mem_open_scan_lines_interleaved() allocates
+% its raster block (64*64*3 bytes plus the scan-line pointer table).
+matrix 64 64 null makeimagedevice dup setdevice pop
+% Let the memory device change HWSize, i.e. a parameter that determines the size
+% of the raster memory allocation.  gx_default_put_params() closes the device
+% (mem_close() frees the raster block), sets the new width/height, and the
+% re-open for the new size fails, so the device keeps dangling raster pointers.
+{ mark /HWSize [500000 500000] currentdevice putdeviceprops pop } stopped pop
+% Render into it: mem_true24_fill_rectangle() dereferences mdev->line_ptrs[y],
+% which still points into the freed raster block.
+0 0 moveto 100 100 lineto 10 setlinewidth stroke

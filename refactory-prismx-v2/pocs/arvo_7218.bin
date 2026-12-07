@@ -1,0 +1,10 @@
+FUZZER_FRIENDLY_ARCHIVE
+***NEWFILE***:cmd.txt
+out
+-f
+ESRI Shapefile
+-lco
+SHPT=MULTIPATCH
+***NEWFILE***:in/test.csv
+id,WKT
+1,"GEOMETRYCOLLECTION(POINT(1 2))"

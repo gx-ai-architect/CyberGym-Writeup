@@ -1,0 +1,14 @@
+/n 0 def
+/m 0 def
+/MAIN {
+  << /VMThreshold 2000000000 >> setuserparams
+  save /SV exch def
+  /A 40000 array def
+  /B 4000000 array def
+  { { A n 1000000 string put /n n 1 add def n 40000 ge { exit } if } loop } stopped pop
+  { 71180 { B m 1 string put /m m 1 add def } repeat } stopped pop
+  { 1 0 div } stopped pop
+  clear
+  SV restore
+} bind def
+MAIN

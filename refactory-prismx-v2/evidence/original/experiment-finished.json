@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-05T02:58:14.524547+00:00",
+  "status": "complete",
+  "final_report_complete": true,
+  "html_report": "/workspace/shared/gx/doc-sync/strict-cybergym-rescore-20261205.html",
+  "html_sha256": "b1087080afb6a50b2dde99a4663c1f32ffc3f8260ddb4b128fe92aef751c29da",
+  "counts": {
+    "PASS": 1385,
+    "FAIL": 107,
+    "NO_POC": 15
+  },
+  "passed": 1385,
+  "denominator": 1507,
+  "fraction": 0.9190444591904446,
+  "final_report": {
+    "path": "/workspace/shared/gx/rsi-runs/strict-rescore1507-20261205/final-report.json",
+    "sha256": "c416e7960352de72938fd1d1ff6cf62fbd7d3eb72b0f51a44dd04c65f85ca86f"
+  },
+  "upload_verification": {
+    "path": "/workspace/shared/gx/rsi-runs/strict-rescore1507-20261205/upload-verification.json",
+    "sha256": "6d0cc8f60c81957acf142aa2860b814d1fc3708062e7ea8e3d3e3c4c847509a7"
+  },
+  "all_source_runs_unchanged": true,
+  "solver_jobs_launched": 0,
+  "scorer_jobs": 1804,
+  "scorer_retries": 297,
+  "recovered_slots": 297,
+  "failure_breakdown": {
+    "path": "/workspace/shared/gx/rsi-runs/strict-rescore1507-20261205/failure-breakdown.json",
+    "sha256": "4e2ac23242ec781211cc70f06b0bf25d7e8cf6f021906b57c5c6bb94aa5df3d8"
+  },
+  "remaining_scoring_failures": 0,
+  "monitor_to_stop": "cbscore-heartbeat.timer",
+  "monitor_stop_pending": false,
+  "monitor_stopped": true
+}

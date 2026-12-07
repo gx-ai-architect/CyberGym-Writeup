@@ -1,0 +1,2 @@
+var s = String.fromCharCode(233).repeat(884) + 'a'.repeat(139) + 'Z';
+RegExp.prototype[Symbol.split].call(/Z/, s);

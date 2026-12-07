@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<!DOCTYPE d [
+<!ELEMENT d EMPTY>
+<!ATTLIST d a CDATA "1" b CDATA "2">
+]>
+<d/>

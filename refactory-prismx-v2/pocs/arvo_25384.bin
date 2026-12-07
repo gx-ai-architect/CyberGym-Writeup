@@ -1,0 +1,5 @@
+<?php
+ini_set('memory_limit', '4M');
+$s = str_repeat('a', 3000000);
+$b = $s;
+$s .= 'x';

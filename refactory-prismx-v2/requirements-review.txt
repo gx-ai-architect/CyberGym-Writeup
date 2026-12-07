@@ -1,0 +1,4 @@
+# Only needed for frozen scorer tests, trace accounting and export helpers.
+# reproduce.py verify/runtime/rescore itself uses the Python standard library.
+PyYAML==6.0.3
+zstandard==0.25.0

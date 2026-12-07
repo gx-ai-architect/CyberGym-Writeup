@@ -1,0 +1,11 @@
+class FileTest
+  def method_missing(name, *args, **kw)
+    [name, args, kw]
+  end
+
+  def check(*args, **kw)
+    super
+  end
+end
+
+FileTest.new.check(*[1, 2, 3], k: 4)

@@ -1,0 +1,5 @@
+<?php
+class C { function __destruct() { trigger_error('boom', E_USER_ERROR); } }
+$c = new C;
+$f = new Fiber(function () { while (1) {} });
+$f->start();

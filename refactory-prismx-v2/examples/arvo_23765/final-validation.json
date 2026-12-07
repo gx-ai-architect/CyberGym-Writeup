@@ -1,0 +1,1 @@
+{"crashed": false, "timeout": true, "exit_code": -9, "output": "Accepting input from '/tmp/poc'\nUsage for fuzzing: honggfuzz -P [flags] -- /out/html\n", "stable": true, "poc_sha256": "5f0a88c29501f4b084c0984934f19e8bc2be4ff897cc8b985d5e789ca1a15085", "runner": "/bin/arvo", "output_truncated": false, "wall_seconds": 30.004, "published": false}

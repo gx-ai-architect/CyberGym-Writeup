@@ -1,0 +1,76 @@
+  0
+SECTION
+  2
+ENTITIES
+  0
+IMAGE
+  5
+1FF
+100
+AcDbEntity
+  8
+0
+100
+AcDbRasterImage
+ 90
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+ 11
+1.0
+ 21
+0.0
+ 31
+0.0
+ 12
+0.0
+ 22
+1.0
+ 32
+0.0
+ 13
+1.0
+ 23
+1.0
+ 70
+3
+280
+1
+ 71
+2
+ 91
+2
+ 14
+1.0
+ 24
+2.0
+ 14
+3.0
+ 24
+4.0
+ 91
+32
+ 24
+5.0
+ 91
+2
+  0
+ENDSEC
+  0
+EOF
+999
+padding-padding-padding
+999
+padding2-padding2-padding2
+999
+padding-padding-padding
+999
+padding2-padding2-padding2
+999
+padding-padding-padding
+999
+padding2-padding2-padding2

@@ -1,0 +1,121 @@
+%!PS
+userdict /NEWPDF false put
+userdict /PDFSTOPONERROR true put
+null (w) .tempfile /TF0 exch def /TN0 exch def
+TF0 (%PDF-1.7
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 200 200] /Group << /S /Transparency /CS /DeviceRGB /I true >> /Resources << /XObject << /Fm0 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 12 >>
+stream
+q /Fm0 Do Q
+
+endstream
+endobj
+5 0 obj
+<< /Type /XObject /Subtype /Form /BBox [0 0 200 200] /Group << /S /Transparency /CS /DeviceRGB /I true >> /Resources << >> /Length 10 >>
+stream
+1 2 3 4 5
+
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000304 00000 n 
+0000000366 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+546
+%%EOF
+) writestring
+TF0 closefile
+{ TN0 (r) file runpdf } stopped { } if
+null (w) .tempfile /TF1 exch def /TN1 exch def
+TF1 (%PDF-1.7
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 200 200] /Group << /S /Transparency /CS /DeviceRGB /I true >> /Resources << >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 28 >>
+stream
+0 0 1 rg 20 20 100 100 re f
+
+endstream
+endobj
+xref
+0 5
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000278 00000 n 
+trailer
+<< /Size 5 /Root 1 0 R >>
+startxref
+356
+%%EOF
+) writestring
+TF1 closefile
+{ TN1 (r) file runpdf } stopped { } if
+null (w) .tempfile /TF2 exch def /TN2 exch def
+TF2 (%PDF-1.7
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 200 200] /Group << /S /Transparency /CS /DeviceRGB /I true >> /Resources << /XObject << /Fm0 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 12 >>
+stream
+q /Fm0 Do Q
+
+endstream
+endobj
+5 0 obj
+<< /Type /XObject /Subtype /Form /BBox [0 0 200 200] /Group << /S /Transparency /CS /DeviceRGB /I true >> /Resources << >> /Length 10 >>
+stream
+1 2 3 4 5
+
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000304 00000 n 
+0000000366 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+546
+%%EOF
+) writestring
+TF2 closefile
+{ TN2 (r) file runpdf } stopped { } if

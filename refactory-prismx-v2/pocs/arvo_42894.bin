@@ -1,0 +1,5 @@
+<?php
+class D { function __destruct() { global $r; $r['p1']=1; $r['p2']=1; $r['p3']=1; } }
+$a = ['q1'=>1,'q2'=>1,'q3'=>1,'q4'=>1,'q5'=>1,'q6'=>1,'q7'=>1,'k'=>new D];
+$r = &$a;
+unset($a['k']);

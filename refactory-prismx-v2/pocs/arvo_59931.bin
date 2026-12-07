@@ -1,0 +1,24 @@
+class Hop
+  def initialize(n = nil)
+    @n = n
+  end
+  def to_s
+    @n.join
+  end
+end
+
+class Entry
+  def initialize(n)
+    @n = n
+  end
+  def inspect
+    @n
+  end
+end
+
+K = 600
+hop = Hop.new
+a = [hop]
+(K - 1).times { a = [a] }
+hop.instance_variable_set(:@n, a)
+[Entry.new(a)].inspect

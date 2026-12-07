@@ -1,0 +1,2 @@
+INVITE sip:bob@example.com SIP/2.0
+Via: SIP/2.0/UDP host.example.com

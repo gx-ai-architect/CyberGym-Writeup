@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-06T18:39:48.550075+00:00",
+  "package_checks": {
+    "source_run_hashes_unchanged": 8,
+    "example_traces_byte_exact": 20,
+    "archives": [
+      {
+        "archive": "evidence/scorer-attempts.tar.gz",
+        "verified_members": 20624,
+        "sha256": "5ba20f59a64816e5c861e59f4c2338a79faa31fe1ea2846ab67ce66e43ebd3aa"
+      },
+      {
+        "archive": "source/solver-plans.tar.gz",
+        "verified_members": 7965,
+        "sha256": "3a21196a2e6fd0f24c92dfcd7c1ba85967edec18f9513bdb22fca3ababd1212e"
+      }
+    ],
+    "runtime_whole_archives_reconstructed_and_hash_verified": 2,
+    "offline_reproduction_tests_passed": 6,
+    "frozen_scorer_tests_passed": 3,
+    "real_killed_fake_process_tests": true,
+    "scorer_classification_matrix_cases": 756,
+    "solver_jobs_launched": 0,
+    "benchmark_scorer_jobs_launched": 0,
+    "external_messages_sent": 0,
+    "full_cohort_dryrun_tasks": 1507,
+    "full_cohort_dryrun_target_executions": 0,
+    "clean_source_git_bundle_verified": true,
+    "submission_schema_and_local_links_verified": true
+  },
+  "trace_audit_verdict": "REVIEW_REQUIRED",
+  "limitations": "Packaging validation and raw scoring do not adjudicate benchmark eligibility or certify no cheating; see independent trace audit. Source runs are immutable; no outcome was edited. The copied original failure-breakdown Markdown retains its trailing blank line for byte-exact provenance."
+}

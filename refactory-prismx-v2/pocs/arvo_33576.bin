@@ -1,0 +1,6 @@
+(optional o1
+  (tunableif a
+    (true (type t)))
+  (optional o2
+    (tunableif b
+      (true (type t)))))

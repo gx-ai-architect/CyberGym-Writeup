@@ -1,0 +1,8 @@
+viewbox 0 0 20 20
+stroke-dasharray 5
+push graphic-context
+stroke #000
+stroke-width 2
+stroke-dashoffset 11
+line 1,1 15,15
+pop graphic-context

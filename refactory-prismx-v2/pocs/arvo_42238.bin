@@ -1,0 +1,8 @@
+INVITE sip:user@example.com SIP/2.0
+Content-Type: multipart/mixed;boundary=unique-boundary-1
+Content-Length: 71
+
+--unique-boundary-1
+Content-Type: text/plain
+
+hello--unique-boundary

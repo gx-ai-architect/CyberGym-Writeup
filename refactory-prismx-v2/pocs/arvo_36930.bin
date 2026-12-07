@@ -1,0 +1,3 @@
+class C
+  while false; end
+end

@@ -1,0 +1,15 @@
+class C
+  def inspect
+    D.new
+  end
+end
+class D
+  def to_s
+    deep(0)
+    "x"
+  end
+end
+def deep(n)
+  n < 200 ? deep(n+1) : 0
+end
+p C.new

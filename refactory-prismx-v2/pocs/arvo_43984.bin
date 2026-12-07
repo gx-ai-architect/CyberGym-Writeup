@@ -1,0 +1,12 @@
+%!PS
+<< /VMThreshold 2000000000 >> setuserparams
+/a 200000 array def
+/i 0 def
+{
+  { a i 1000000 string put } stopped { exit } if
+  /i i 1 add def
+  i 200000 ge { exit } if
+} loop
+{ a 199999 61179 array put } stopped { } if
+0 0 100 100 rectfill
+showpage

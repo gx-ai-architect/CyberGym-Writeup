@@ -1,0 +1,5 @@
+viewbox 0 0 10 10
+push clip-path 'clip1'
+push graphic-context
+fill black
+rectangle 1,1 5,5

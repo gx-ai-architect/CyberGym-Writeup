@@ -1,0 +1,14 @@
+A % color-scheme selector byte consumed by the harness
+% --- .currentoutputdevice UAF: subclass child freed while a PS VM ref exists ---
+save
+% create a device instance in LOCAL vm (inside the save) so restore will free it
+/cups findprotodevice copydevice setdevice
+% install a subclassing device on the chain (firstpage/lastpage handler)
+<< /FirstPage 1 >> setpagedevice
+% .setpagedevice internally executes ".currentoutputdevice", which pushes a
+% t_device ref to the CHILD of the subclassed device and rc_increments it
+<< /PageSize [10 10] >> setpagedevice
+% restore finalizes the subclass parent (freeing its child) and then the
+% retained psi_device_ref -> use-after-free in psi_device_ref_finalize
+restore
+( survived ) =

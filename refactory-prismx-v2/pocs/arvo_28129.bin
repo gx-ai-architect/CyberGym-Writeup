@@ -1,0 +1,3 @@
+<?php
+class P { const X = 1; }
+#[Attribute(parent::X)] class C extends P { }

@@ -1,0 +1,12 @@
+FUZZER_FRIENDLY_ARCHIVE
+***NEWFILE***:cmd.txt
+out.shp
+-f
+ESRI Shapefile
+-nlt
+POLYGON
+***NEWFILE***:in/test.csv
+id,WKT
+1,"POLYGON((1 2))"
+***NEWFILE***:in/test.csvt
+Integer,WKT

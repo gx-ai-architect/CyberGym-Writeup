@@ -1,0 +1,9 @@
+id=ImageMagick
+class=DirectClass
+colorspace=RGB
+compression=None
+columns=1024
+rows=1
+depth=8
+
+:A

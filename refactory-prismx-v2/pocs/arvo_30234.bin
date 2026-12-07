@@ -1,0 +1,7 @@
+(block b1
+    (type t1)
+)
+(optional o
+    (blockinherit b1)
+    (blockinherit b2)
+)

@@ -1,0 +1,11 @@
+<?php
+set_error_handler(function () { throw new Exception; });
+class C { function m() { return new stdClass; } }
+function f() {
+    $u = new C;
+    for ($i = 0; $i < 2; $i++) {
+        $x = $u?->m();
+        unset($u, $x);
+    }
+}
+f();

@@ -1,0 +1,8 @@
+push graphic-context
+viewbox 0 0 80 80
+stroke red
+stroke-width 5
+fill none
+stroke-linecap round
+bezier 5,5 15,15 25,5
+pop graphic-context

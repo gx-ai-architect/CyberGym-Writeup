@@ -1,0 +1,5 @@
+<?php
+class C{public $p=1;function __toString(){return "abcde";}}
+$b = str_repeat("x", 100000000);
+$a = new C;
+$a .= $b;

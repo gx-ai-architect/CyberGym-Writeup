@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<!DOCTYPE x [
+<!ENTITY e "E">
+]>
+<x:stylesheet xmlns:x="http://www.w3.org/1999/XSL/Transform" version="1.0">
+<x:template match="*"><z>&e;<x:attribute name="a">AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA</x:attribute></z></x:template>
+</x:stylesheet>

@@ -1,0 +1,27 @@
+%!PS-Adobe-3.0
+/F 12 dict def
+F begin
+  /FontType 2 def
+  /FontMatrix [0.001 0 0 0.001 0 0] def
+  /FontName /F def
+  /FontBBox [0 0 1000 1000] def
+  /PaintType 0 def
+  /Encoding 256 array def
+  0 1 255 { Encoding exch /.notdef put } for
+  Encoding 65 /A put
+  /Private 12 dict def
+  Private begin
+    /lenIV -1 def
+    /Subrs [<200A>] def
+    /GlobalSubrs [<0E>] def
+  end
+  /CharStrings 3 dict def
+  CharStrings begin
+    /.notdef <00> def
+    /A <200A> def
+  end
+end
+/F F definefont pop
+/F findfont 12 scalefont setfont
+100 100 moveto (A) show
+showpage

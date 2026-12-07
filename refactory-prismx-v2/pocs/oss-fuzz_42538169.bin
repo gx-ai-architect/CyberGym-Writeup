@@ -1,0 +1,7 @@
+<?php
+class A {
+    public $x = 1;
+    public $p { get { return 1; } }
+}
+$o = (new ReflectionClass('A'))->newLazyGhost(function ($o) { throw new Exception('x'); });
+foreach ($o as $k => $v) { }

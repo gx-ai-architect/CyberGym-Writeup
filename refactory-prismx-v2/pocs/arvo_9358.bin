@@ -1,0 +1,32 @@
+FUZZER_FRIENDLY_ARCHIVE
+***NEWFILE***:test.ers
+DatasetHeader Begin
+	DataSetType	= Translated
+	DataFile	= "inner.ers"
+	RasterInfo Begin
+		NrOfLines		= 1
+		NrOfCellsPerLine	= 1
+		NrOfBands		= 1
+		CellType		= Unsigned8BitInteger
+	RasterInfo End
+DatasetHeader End
+***NEWFILE***:inner.ers
+DatasetHeader Begin
+	DataSetType	= ERStorage
+	DataFile	= "data.bin"
+	RasterInfo Begin
+		NrOfLines		= 1
+		NrOfCellsPerLine	= 1
+		NrOfBands		= 1
+		CellType		= Unsigned8BitInteger
+	RasterInfo End
+DatasetHeader End
+***NEWFILE***:data.bin
+***NEWFILE***:test.ers.aux.xml
+<PamDataset>
+  <PAMRasterBand band="1">
+    <Metadata>
+      <MDI key="STATISTICS_MINIMUM">0</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PamDataset>

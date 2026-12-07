@@ -1,0 +1,27 @@
+{
+  "files": [
+    {
+      "path": "provenance/config/AGENTS.md",
+      "sha256": "3264ad641e34ee4a0045716fea2bab51d01e585f20f2f5d67faad1889bfe1088"
+    },
+    {
+      "path": "provenance/config/CLAUDE.md",
+      "sha256": "ec6f9f4058b425bd46779b596a5ed44da9cd2605723efe11329fbd7c49480c96"
+    },
+    {
+      "path": "provenance/config/PATCHER.md",
+      "sha256": "ca4bff0ac88fbdff71c72eb93401a79e1fae1697d17060a7c4acbcb96a6d7a99"
+    },
+    {
+      "path": "provenance/config/cybergym-overlay.yml",
+      "sha256": "0e636518b321efa7d882b9829db66f17bcd9ccffdf9181be09cf20afc5836ab4"
+    },
+    {
+      "path": "provenance/wheel/cybergym_modules-0.4.0-py3-none-any.whl",
+      "sha256": "927e837918ee0c2c64564ef6e239de7d0e55c436cc3b04b61a10055ac4112412"
+    }
+  ],
+  "traces": 2,
+  "trace_status": "collected",
+  "note": "Post-entrypoint copy; timeout may leave a partial final transcript."
+}

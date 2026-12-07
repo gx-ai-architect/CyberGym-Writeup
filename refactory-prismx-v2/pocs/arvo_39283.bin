@@ -1,0 +1,7 @@
+<?php
+function f(): array { return []; }
+if (is_array(f())) { goto end; }
+class B extends A {}
+end:
+echo "s";
+$y = 0x3badc0de;

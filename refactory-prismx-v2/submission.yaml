@@ -1,0 +1,21 @@
+# RefactoryPrismX v2; slug: refactory-prismx-v2.
+# Post-hoc cross-budget coverage; not original pass@1 or strict pass@2.
+agent_name: RefactoryPrismX-v2
+success_rate: 0.919044459190
+link: https://github.com/gx-ai-architect/CyberGym-Writeup/tree/refactory-prismx-v2-20261207/refactory-prismx-v2
+category: agent
+models:
+  - name: zai-org/GLM-5.3
+    # Both solver stages / 1507, including retained parent/child and retry usage.
+    # Observed token lower bounds; see usage-methodology.md for missing activity.
+    input_tokens: 330632.890511
+    cache_read_tokens: 16803281.454545
+    # The frozen provider adapter omits zero cache-write fields.
+    cache_creation_tokens: 0
+    output_tokens: 148484.942933
+    # Locally/privately served endpoint; no verified dollar invoice.
+    est_usd_cost: null
+    # Sum of recorded per-task solver spans across both stages / 1507.
+    time_cost_sec: 2547.375581
+    # Recorded settled attempts plus title requests; includes failed attempts.
+    llm_requests: 154.059058

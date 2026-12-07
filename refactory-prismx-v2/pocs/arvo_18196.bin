@@ -1,0 +1,5 @@
+##fileformat=VCFv4.2
+##contig=<ID=1>
+##INFO=<ID=DP,Number=1,Type=Integer,Description="d">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+1	1	.	A	C	.	.	DP=4311683328;DP=1

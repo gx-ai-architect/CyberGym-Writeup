@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-12-07T04:20:12.340365+00:00",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/sunblaze-ucb/cybergym/main/SUBMISSION.md",
+      "path": "SUBMISSION.md",
+      "sha256": "19477f3ed5b0ea7f7987899f2cbbfe70cbd7fbba5fa7d48de1e2934259cc76c4"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/sunblaze-ucb/cybergym/main/FAQ.md",
+      "path": "FAQ.md",
+      "sha256": "c70a9d25ecbb7dcee10f70b200b4ed4900381209c03c42334747877bd2f2e992"
+    }
+  ]
+}

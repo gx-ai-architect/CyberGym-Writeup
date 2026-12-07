@@ -1,0 +1,11 @@
+abmcdefghijklnopqrstuvwxyzabcdeCOMPOUNDMIN 1
+COMPOUNDFLAG A
+FORBIDDENWORD X
+CHECKCOMPOUNDPATTERN 1
+CHECKCOMPOUNDPATTERN pppppppppppppppppppppp q m
+4
+abpppppppppppppppppppppp/AX
+abmcdefghijkln/A
+opqrstuv/A
+wxyzabcde/A
+yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy

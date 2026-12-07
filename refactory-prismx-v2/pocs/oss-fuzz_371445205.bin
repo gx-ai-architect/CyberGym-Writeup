@@ -1,0 +1,6 @@
+<?php
+#[Attribute]
+class A {}
+#[A(foo: 1)]
+class B {}
+(new ReflectionClass('B'))->getAttributes()[0]->newInstance();

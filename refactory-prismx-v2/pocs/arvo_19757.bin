@@ -1,0 +1,5 @@
+nGET /x HTTP/1.1
+sec-websocket-key: 012345678901234567890123
+sec-websocket-extensions: permessage-deflate
+
+Â"3DcV/A²B'Hf"3DİÌ

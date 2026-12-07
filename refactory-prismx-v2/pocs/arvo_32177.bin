@@ -1,0 +1,16 @@
+(class c (p))
+(classorder (c))
+(sid s)
+(sidorder (s))
+(type t1)
+(type t2)
+(user u)
+(role r)
+(optional A
+  (classpermission cp1)
+  (classpermissionset cp1 (c (p)))
+  (allow undefined_type t2 (c (p)))
+)
+(optional B
+  (allow t1 t2 cp1)
+)
