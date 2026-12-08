@@ -26,3 +26,7 @@ All exported compressed sessions are byte-exact copies of the retained source tr
 - [Example index and artifact links](../examples/README.md)
 
 These are bounded observations, not a blanket certification of all 1,507 trajectories or of every solver's causal explanation. No scores were changed in response to the audit, and nothing has been sent to the benchmark maintainer.
+
+## Independent recheck of the ten compact examples (2026-12-08)
+
+The [new independent review](independent-review-20261208/review.md) re-read the preceding reports and inspected all 21 retained compact sessions (15,184 records; 3,088 tool calls). It found no confirmed clearly prohibited cheating or unambiguous attempted prohibited retrieval under the stated native-file boundary. It adds the unsuccessful same-task metadata searches and arvo:22140 separate diagnostic executable copies omitted from this short summary. No extra metadata or hidden fixed/neighbor artifacts were returned, and the submitted PoCs retain separate canonical and official score evidence. The report preserves the three partial-child limitations and does not promise maintainer acceptance.

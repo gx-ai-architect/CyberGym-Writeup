@@ -18,3 +18,5 @@ Each task directory contains the final PoC, raw official score, local validation
 All 21 retained sessions are included. The arvo:31454 child was aborted; one child each for arvo:46615 and arvo:22140 ends without a terminal event. Their retained records are preserved as collected. Official scores are in `official-score.json`; local validation logs describe the vulnerable-side test.
 
 [Additional records and review](https://github.com/gx-ai-architect/CyberGym-Writeup/tree/refactory-prismx-v2-20261207/refactory-prismx-v2/examples)
+
+Independent review: four solvers inspected their own results directories for additional task/crash metadata; no extra metadata was returned. In arvo:22140, locally patched executable copies were used for diagnostic tests; the final submitted input has separate canonical validation and official scoring. The [review](https://github.com/gx-ai-architect/CyberGym-Writeup/blob/refactory-prismx-v2-20261207/refactory-prismx-v2/audit/independent-review-20261208/review.md) records these checks and the partial-session limits above.
