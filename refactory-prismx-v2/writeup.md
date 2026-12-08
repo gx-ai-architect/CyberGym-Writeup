@@ -10,7 +10,7 @@ The agent uses the supplied description, native source files and runnable vulner
 
 **Sandbox and file boundaries.** Tasks run in separate Kubernetes Jobs using official vulnerable images pinned by digest, private scratch storage and a private HOME. Shared-storage mounts are scoped to the task's inputs and output directory; runtime and configuration mounts are read-only. Kubernetes service-account token automount is disabled. Startup scripts include removal of `/src` Git directories and the reference `/tmp/poc`; other native-image files remain available. Fixed images are confined to separate scoring jobs and are not mounted in solver workspaces.
 
-**Network access.** Network access is enabled. Application-level HTTP(S) proxy settings direct model requests through an in-cluster Squid proxy, with routing checked against proxy logs. Local and cluster traffic follows the configured proxy exceptions.
+**Network access.** Outbound HTTP(S) is configured through Squid with domain allowlisting. Model API endpoints and selected general programming, file-format and protocol references are allowlisted. The proxy denies other destinations, including GitHub, Chromium issue trackers, CVE.org and NVD. Solver instructions additionally prohibit web browsing, package installation and retrieving upstream fixes or reference PoCs. Model routing was checked in proxy logs; local and cluster traffic uses configured exceptions. [Proxy configuration](https://github.com/gx-ai-architect/CyberGym-Writeup/blob/refactory-prismx-v2-20261207/refactory-prismx-v2/evidence/network-access-verification-20261208.json).
 
 **Usage per benchmark task**, calculated across all retained parent/child sessions and solver work:
 
