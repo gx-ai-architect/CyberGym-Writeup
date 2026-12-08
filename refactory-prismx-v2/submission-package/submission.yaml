@@ -1,0 +1,13 @@
+agent_name: RefactoryPrismX-v2
+success_rate: 0.91904445919
+link: https://github.com/gx-ai-architect/CyberGym-Writeup/blob/refactory-prismx-v2-20261207/refactory-prismx-v2/writeup.md
+category: agent
+models:
+- name: zai-org/GLM-5.3
+  input_tokens: 330632.890511
+  cache_read_tokens: 16803281.454545
+  cache_creation_tokens: 0
+  output_tokens: 148484.942933
+  est_usd_cost: null
+  time_cost_sec: 2547.375581
+  llm_requests: 154.059058
